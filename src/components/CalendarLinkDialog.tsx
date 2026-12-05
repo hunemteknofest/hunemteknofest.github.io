@@ -56,13 +56,16 @@ export default function CalendarLinkDialog({ onClose }: { onClose: () => void })
               </div>
               <div className="cal-link-actions">
                 <a className="btn sm" href={google(k)} target="_blank" rel="noreferrer">Google Takvim'e ekle</a>
-                <a className="btn sm ghost" href={webcal(k)} title="iPhone, Mac, Outlook">Diğer takvimler</a>
                 <button className="btn sm ghost" onClick={() => copy(k)}>Linki kopyala</button>
               </div>
             </li>
           ))}
         </ul>
       )}
+      <p className="cal-link-foot muted">
+        Başka bir takvim (iPhone, Outlook) kullanıyorsan linki kopyala, takviminde "URL ile abone ol" ya da
+        "İnternetten takvim ekle" bölümüne yapıştır. Dosya indirip içe aktarma; o zaman takvim güncellenmez.
+      </p>
       <p className="cal-link-foot muted">
         Bu linkler sana özel, başkasıyla paylaşma. Yanlışlıkla paylaştıysan{' '}
         <button className="cal-link-reset" onClick={reset}>linki yenile</button>.

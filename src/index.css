@@ -587,6 +587,6 @@ img.avatar { object-fit: cover; display: inline-block; background: #e5e9ef; }
 .cal-link-main { display: flex; flex-direction: column; gap: 2px; }
 .cal-link-main .muted { font-size: 12px; }
 .cal-link-list a.btn { text-decoration: none; }
-.cal-link-foot { margin-top: 14px; font-size: 12px; }
+.cal-link-foot { margin-top: 12px; font-size: 12px; }
 .cal-link-reset { font-size: 12px; color: var(--ink-2); text-decoration: underline; }
 .cal-link-reset:hover { color: var(--late); }
