@@ -1,6 +1,6 @@
 # Görev Takip
 
-HÜNEM Teknofest ekibinin görev takip sitesi: https://hacitural.github.io/hunem-teknofest/
+HÜNEM Teknofest ekibinin görev takip sitesi: https://hunemteknofest.github.io/
 
 Ön yüz React + Vite (GitHub Pages), veri ve giriş Supabase.
 
