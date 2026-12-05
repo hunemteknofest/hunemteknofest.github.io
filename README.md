@@ -1,6 +1,8 @@
 # Görev Takip
 
-Ekip içi görev takip sitesi. Ön yüz React + Vite (GitHub Pages), veri ve giriş Supabase.
+HÜNEM Teknofest ekibinin görev takip sitesi: https://hacitural.github.io/hunem-teknofest/
+
+Ön yüz React + Vite (GitHub Pages), veri ve giriş Supabase.
 
 Yapı: **Alan** (Nötronik, Termal Hidrolik) → **Pano** (Görev takip çizelgesi) →
 **Sütun** (Fikirler, Yapılacak, Yapılıyor, İnceleniyor, Yapıldı) → **Görev**
@@ -38,3 +40,14 @@ Arka planda giriş e-postası `kullaniciadi@gorev.local` olur.
 ## Veritabanı değişikliği
 
 Yeni dosya `supabase/migrations/` altına, sonra `npx supabase db push --remote`.
+
+## Yayınlama
+
+```
+npm run yayinla
+```
+
+Siteyi `.env.local` ile derler ve `gh-pages` dalına gönderir; GitHub Pages
+bir iki dakikada günceller. Supabase'in yayımlanabilir anahtarı derlenmiş
+koda girer, bu normaldir (veriyi giriş ve RLS kuralları korur). Gizli anahtar
+(`.env`) hiçbir zaman derlemeye girmez.
