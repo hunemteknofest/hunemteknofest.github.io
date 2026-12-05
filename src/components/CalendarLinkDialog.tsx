@@ -64,7 +64,7 @@ export default function CalendarLinkDialog({ onClose }: { onClose: () => void })
       )}
       <p className="cal-link-foot muted">
         Başka bir takvim (iPhone, Outlook) kullanıyorsan linki kopyala, takviminde "URL ile abone ol" ya da
-        "İnternetten takvim ekle" bölümüne yapıştır. Dosya indirip içe aktarma; o zaman takvim güncellenmez.
+        "İnternetten takvim ekle" bölümüne yapıştır.
       </p>
       <p className="cal-link-foot muted">
         Bu linkler sana özel, başkasıyla paylaşma. Yanlışlıkla paylaştıysan{' '}
