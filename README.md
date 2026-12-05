@@ -41,6 +41,18 @@ Arka planda giriş e-postası `kullaniciadi@gorev.local` olur.
 
 Yeni dosya `supabase/migrations/` altına, sonra `npx supabase db push --remote`.
 
+## Takvim linki (sunucu fonksiyonu)
+
+Proje takvimindeki "Takvimine ekle" linkleri `supabase/functions/takvim/`
+fonksiyonundan gelir (Google/Apple takvimi için `.ics`). Değiştirince:
+
+```
+npx supabase functions deploy takvim --no-verify-jwt --use-api
+```
+
+`--no-verify-jwt` şart: takvim uygulamaları giriş yapamaz, kişiye özel gizli
+link anahtar görevi görür.
+
 ## Yayınlama
 
 ```

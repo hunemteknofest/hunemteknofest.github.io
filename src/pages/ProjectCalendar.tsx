@@ -4,6 +4,7 @@ import { supabase } from '../lib/supabase'
 import { useWorkspace } from '../lib/workspace'
 import type { Category } from '../lib/types'
 import MonthGrid from '../components/MonthGrid'
+import CalendarLinkDialog from '../components/CalendarLinkDialog'
 import { cv } from '../components/ui'
 
 type CalTask = {
@@ -21,6 +22,7 @@ export default function ProjectCalendar() {
   const [tasks, setTasks] = useState<CalTask[]>([])
   const [hidden, setHidden] = useState<string[]>(() => JSON.parse(localStorage.getItem('gt-cal-hidden') ?? '[]'))
   const [mine, setMine] = useState(false)
+  const [linkOpen, setLinkOpen] = useState(false)
 
   const load = useCallback(() => {
     supabase.from('tasks')
@@ -74,9 +76,12 @@ export default function ProjectCalendar() {
 
   return (
     <div className="page project-cal">
-      <header className="page-head">
-        <h1>Proje takvimi</h1>
-        <p className="muted">Bütün alanlardaki görevler planlanan bitiş tarihlerinde, alanın rengiyle görünür.</p>
+      <header className="page-head with-action">
+        <div>
+          <h1>Proje takvimi</h1>
+          <p className="muted">Bütün alanlardaki görevler planlanan bitiş tarihlerinde, alanın rengiyle görünür.</p>
+        </div>
+        <button className="btn ghost" onClick={() => setLinkOpen(true)}>Takvimine ekle</button>
       </header>
       <div className="calendar">
         <MonthGrid renderDay={renderDay} extra={
@@ -91,6 +96,7 @@ export default function ProjectCalendar() {
           </div>
         } />
       </div>
+      {linkOpen && <CalendarLinkDialog onClose={() => setLinkOpen(false)} />}
     </div>
   )
 }
